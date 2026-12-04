@@ -30,6 +30,65 @@
   },
   "jobs": [
     {
+      "id": "site-reliability-engineer-sre-devsecops-automation",
+      "hot": true,
+      "postedAt": "04/12/2026",
+      "group": "ops",
+      "title": "Site Reliability Engineer (SRE) – DevSecOps & Automation",
+      "level": "Middle",
+      "salary": "Thỏa thuận",
+      "deadline": "03/01/2027",
+      "location": "Hà Nội",
+      "desc": "Cung cấp các sản phẩm và giải pháp điện toán đám mây được tùy chỉnh để đáp ứng nhu cầu đặc thù của từng ngành nghề.",
+      "stack": [
+        "Python",
+        "Golang",
+        "Kubernetes",
+        "Terraform",
+        "Ansible"
+      ],
+      "keywords": "site reliability engineer – devsecops & automation  python golang kubernetes terraform ansible linux prometheus grafana jenkins gitlab ci/cd",
+      "source": "https://fptsmartcloud.com/job_opportunity/site-reliability-engineer-sre-devsecops-automation/",
+      "detail": {
+        "type": "Toàn thời gian",
+        "duties": [
+          "Giải pháp chuyên biệt: Cung cấp các sản phẩm và giải pháp điện toán đám mây được tùy chỉnh để đáp ứng nhu cầu đặc thù của từng ngành nghề.",
+          "Platform All-in-One: Tích hợp công nghệ của FPT Smart Cloud với đa dạng giải pháp doanh nghiệp vào một platform thống nhất.",
+          "Vị thế dẫn đầu tại Việt Nam: Tận dụng hạ tầng và nền tảng công nghệ Cloud và AI tiên tiến để hỗ trợ các doanh nghiệp Việt Nam phát triển và scale sản phẩm, dịch vụ trực tuyến.",
+          "Kiến tạo tương lai: Giúp khách hàng đạt được mục tiêu kinh doanh nhanh hơn nhờ quy trình tích hợp và các công nghệ đẳng cấp thế giới.",
+          "Vươn tầm quốc tế: Khẳng định vị thế nhà cung cấp dịch vụ đạt chuẩn quốc tế, với các dịch vụ GPU được vận hành bởi FPT AI Factory tại Việt Nam và Nhật Bản.",
+          "Thiết kế và triển khai các CI/CD và GitOps pipeline (ArgoCD), thiết lập GitOps làm single source of truth và là kênh duy nhất được cấp phép cho mọi thay đổi trên môi trường production.",
+          "Tích hợp các cơ chế kiểm soát bảo mật, bao gồm container image scanning, secret scanning, quản lý secret với Vault và thực thi policy-as-code.",
+          "Xây dựng các template tái sử dụng, Helm charts và pipeline template chuẩn hóa giúp các team product tự chủ deploy ứng dụng một cách đồng nhất mà không cần phụ thuộc vào sự can thiệp của SRE.",
+          "Đo lường và theo dõi operational toil, ưu tiên các sáng kiến tự động hóa dựa trên mức độ tác động và chuyển đổi runbook thành các script có thể thực thi.",
+          "Từng bước triển khai các cơ chế tự phục hồi (self-healing) để giảm thiểu can thiệp thủ công.",
+          "Deploy, scale và duy trì các platform trên nền tảng Kubernetes có tính sẵn sàng cao.",
+          "Quản lý phân bổ tài nguyên, tính sẵn sàng và độ tin cậy cho các hệ thống PaaS quy mô lớn.",
+          "Xây dựng hệ thống monitoring, logging và alerting sử dụng Prometheus, Grafana và Loki.",
+          "Định nghĩa và triển khai Service Level Indicators (SLIs) và Service Level Objectives (SLOs), cùng cơ chế alerting dựa trên SLOs.",
+          "Tham gia lịch trực on-call luân phiên cùng team."
+        ],
+        "experience": "Từ 3 năm",
+        "skills": [
+          "Python",
+          "Golang",
+          "Kubernetes",
+          "Terraform",
+          "Ansible",
+          "Linux",
+          "Prometheus",
+          "Grafana",
+          "Jenkins",
+          "GitLab",
+          "CI/CD"
+        ]
+      },
+      "i18n": {
+        "source": "en",
+        "hash": "340546a73d157c50"
+      }
+    },
+    {
       "id": "forward-deployed-engineer-fde",
       "hot": true,
       "postedAt": "26/11/2026",
