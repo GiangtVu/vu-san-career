@@ -1,6 +1,7 @@
 {
   "source": "https://fptsmartcloud.com/co-hoi-nghe-nghiep/",
   "listed": [
+    "site-reliability-engineer-sre-devsecops-automation",
     "head-of-marketing",
     "forward-deployed-engineer-fde",
     "presales-solution-consultant-genai-ai-agents",
@@ -129,6 +130,199 @@
     "cloud_openstack_engineer"
   ],
   "jobs": [
+    {
+      "id": "site-reliability-engineer-sre-devsecops-automation",
+      "url": "https://fptsmartcloud.com/job_opportunity/site-reliability-engineer-sre-devsecops-automation/",
+      "title": "Site Reliability Engineer (SRE) – DevSecOps & Automation",
+      "image": "https://fptsmartcloud.com/wp-content/uploads/2026/10/Image.jpeg",
+      "sections": [
+        {
+          "title": null,
+          "text": [
+            "For over 37 years, FPT Corporation has been Vietnam’s No. 1 Information and Communications Technology (ICT) company, pioneering digital transformation through advanced technology services and solutions across 30 countries and territories, with a global workforce of more than 80,000 employees.",
+            "As a member company of FPT Corporation, FPT Smart Cloud is a world-class AI and Cloud service provider, committed to accelerating digital transformation for enterprises through agility and innovation. FPT Smart Cloud aims to drive operational breakthroughs through leading-edge services and has established itself as a trusted technology partner to more than 3,000 major customers worldwide across industries such as finance, banking, retail, and many others.",
+            "Our SRE team follows the “Software Engineers doing Operations” principle: solving operational challenges through code rather than manual intervention.",
+            "In this role, you will build and evolve our DevSecOps platform to help product teams deliver software faster and more securely. You will establish standardized self-service workflows, embed security controls into the platform, and replace repetitive operational tasks with automation.",
+            "Build Standardized DevSecOps Workflows",
+            "Develop Self-Service Tools and Platforms",
+            "Drive Operational Automation",
+            "Operate and Manage Kubernetes Platforms",
+            "Establish Observability and SLO Practices",
+            "Incident Management and Prevention",
+            "Operational Process Automation",
+            "Apply AI to Engineering and Operations"
+          ],
+          "groups": [
+            {
+              "title": "About FPT Smart Cloud",
+              "items": []
+            },
+            {
+              "title": "Our Core Strengths",
+              "items": [
+                "Tailored Solutions: Providing cloud computing products and solutions customized to meet the specific needs of different industries.",
+                "All-in-One Platform: Integrating FPT Smart Cloud’s technologies with a wide range of business solutions into a unified platform.",
+                "Leading Position in Vietnam: Leveraging advanced Cloud and AI infrastructure and technology platforms to empower Vietnamese enterprises to develop and scale their online products and services.",
+                "Shaping the Future: Helping customers achieve their business goals faster through integrated processes and world-class technologies.",
+                "Global Expansion: Advancing as an international-standard service provider, with GPU services powered by FPT AI Factory in Vietnam and Japan."
+              ]
+            },
+            {
+              "title": "About the Role",
+              "items": []
+            },
+            {
+              "title": "Key Responsibilities",
+              "items": []
+            },
+            {
+              "title": null,
+              "items": [
+                "Design and implement CI/CD and GitOps pipelines (ArgoCD), establishing GitOps as the single source of truth and the only authorized channel for production changes.",
+                "Integrate security controls, including container image scanning, secret scanning, secret management with Vault, and policy-as-code enforcement."
+              ]
+            },
+            {
+              "title": null,
+              "items": [
+                "Build reusable templates, Helm charts, and standardized pipeline templates to enable product teams to deploy applications independently and consistently without relying on SRE intervention."
+              ]
+            },
+            {
+              "title": null,
+              "items": [
+                "Measure and track operational toil, prioritize automation initiatives based on their impact, and convert runbooks into executable scripts.",
+                "Progressively implement self-healing mechanisms to minimize manual intervention."
+              ]
+            },
+            {
+              "title": null,
+              "items": [
+                "Deploy, scale, and maintain highly available Kubernetes-based platforms.",
+                "Manage resource allocation, availability, and reliability for large-scale PaaS systems."
+              ]
+            },
+            {
+              "title": null,
+              "items": [
+                "Build monitoring, logging, and alerting systems using Prometheus, Grafana, and Loki.",
+                "Define and implement Service Level Indicators (SLIs) and Service Level Objectives (SLOs), with alerting mechanisms driven by SLOs."
+              ]
+            },
+            {
+              "title": null,
+              "items": [
+                "Participate in the team’s shared on-call rotation.",
+                "Conduct root cause analysis (RCA) and write blameless postmortem reports.",
+                "Turn incident findings into preventive measures and automated solutions to reduce recurrence."
+              ]
+            },
+            {
+              "title": null,
+              "items": [
+                "Standardize release, change, and incident management processes.",
+                "Embed operational workflows into tools and platforms rather than relying solely on documentation."
+              ]
+            },
+            {
+              "title": null,
+              "items": [
+                "Leverage AI tools such as Claude and Codex for code generation, code reviews, pipeline and manifest generation, and log analysis.",
+                "Explore and develop AI agents integrated into the team’s operational automation workflows."
+              ]
+            },
+            {
+              "title": "Expected Outcomes Within 12 Months",
+              "items": [
+                "Significantly reduce operational toil across the systems under your responsibility through automation and tooling.",
+                "Increase the percentage of services deployed through standardized CI/CD pipelines with built-in security controls.",
+                "Reduce lead time for changes and change failure rates for product teams using the platform.",
+                "Deliver at least one automation or AI-powered solution that is regularly adopted by multiple teams."
+              ]
+            },
+            {
+              "title": "Requirements",
+              "items": [
+                "Bachelor’s degree in Computer Science, Information Technology, Applied Mathematics and Informatics, Electronics and Telecommunications, or a related field.",
+                "At least 3 years of hands-on software development experience as a Software Engineer or Developer.",
+                "Strong programming skills in at least one language, preferably Python or Go, with solid Bash scripting skills.",
+                "Hands-on experience deploying and operating systems on Kubernetes.",
+                "Proven experience building end-to-end CI/CD pipelines and working with tools such as GitLab/Jenkins, ArgoCD, Helm, Harbor, Vault, and Grafana.",
+                "Experience developing at least one automation solution (tool, script, or bot) that has been adopted and used in a real production environment.",
+                "Strong proficiency in Git and code review practices; ability to read and work with YAML, Dockerfiles, and Helm charts.",
+                "Solid understanding of Linux, command-line tools, and fundamental networking concepts.",
+                "Daily use of AI-powered coding assistants in software development workflows.",
+                "Good English reading and writing skills, particularly for technical documentation."
+              ]
+            },
+            {
+              "title": "Nice to Have",
+              "items": [
+                "CKA, CKAD, or CKS certifications.",
+                "Experience with Infrastructure as Code (IaC) tools such as Terraform or Ansible.",
+                "Knowledge of OWASP Top 10, container security, software supply chain security, and policy-as-code frameworks such as OPA or Kyverno.",
+                "Experience building applications integrated with LLMs or developing AI agents for operational automation."
+              ]
+            },
+            {
+              "title": "What We Are Looking For",
+              "items": [
+                "Automation Mindset: If a task needs to be performed manually for the second time, you start thinking about how to automate it.",
+                "Root Cause Thinking: Go beyond fixing symptoms to identify and address underlying problems.",
+                "Systems Thinking & Standardization: Turn best practices into standards, and standards into reusable tools.",
+                "Ownership & Continuous Learning: Take initiative, embrace challenging problems, and continuously learn, especially in AI and cloud-native technologies.",
+                "Strong Collaboration: Work effectively with Development, QA, and Security teams, treating product teams as customers of the platform."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Top Benefits",
+          "text": [],
+          "groups": [
+            {
+              "title": null,
+              "items": [
+                "Salary: Competitive, pay according to ability. Negotiation during the interview.",
+                "Social insurance and health insurance according to labor laws.",
+                "Creative, open-minded working environment that respects individuals",
+                "FPT Premium Care package",
+                "Activities and culture with FCI and FPT Corporation",
+                "Study support package for children of FCI union",
+                "Sponsor related courses and certifications"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Working Environment",
+          "text": [],
+          "groups": [
+            {
+              "title": null,
+              "items": [
+                "Working Location: Site HN: 7th Floor, FPT Tower, No. 10 Pham Van Bach, Cau Giay Dist, Hanoi",
+                "Working hours:",
+                "8h30 AM – 12h00 PM 1h00 PM – 5h30 PM",
+                "Working days: Monday to Friday (weekends off)"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Contact Person",
+          "text": [
+            "Pham Thi Ha My (Ms.) – Talent Acquisition Team Leader",
+            "Email: Mypth3@fpt.com",
+            "Phone: 0962456194",
+            "FPT Smart Cloud (FCI) Co., LTD",
+            "Address: 7th Floor, FPT Tower, No. 10 Pham Van Bach, Cau Giay Dist, Hanoi",
+            "Websites: FPT Cloud | FPT AI"
+          ],
+          "groups": []
+        }
+      ]
+    },
     {
       "id": "forward-deployed-engineer-fde",
       "url": "https://fptsmartcloud.com/job_opportunity/forward-deployed-engineer-fde/",
