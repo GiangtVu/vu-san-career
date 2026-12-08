@@ -3847,6 +3847,58 @@
       }
     },
     {
+      "id": "ai_product_manager",
+      "hot": false,
+      "postedAt": "08/12/2026",
+      "group": "biz",
+      "title": "AI Product Manager (AI Delivery Center)",
+      "level": "Senior",
+      "salary": "Thỏa thuận",
+      "deadline": "07/01/2027",
+      "location": "Hà Nội",
+      "desc": "Chịu trách nhiệm toàn bộ vòng đời sản phẩm cho các giải pháp GenAI—từ xác thực ý tưởng, phát triển, ra mắt đến cải tiến.",
+      "stack": [],
+      "keywords": "ai product manager ai delivery",
+      "source": "https://fptsmartcloud.com/job_opportunity/ai_product_manager/",
+      "detail": {
+        "type": "Toàn thời gian",
+        "duties": [
+          "Chịu trách nhiệm toàn bộ vòng đời sản phẩm cho các giải pháp GenAI—từ xác thực ý tưởng, phát triển, ra mắt đến cải tiến.",
+          "Xác định chiến lược sản phẩm, xây dựng roadmap, ưu tiên tính năng và phối hợp chặt chẽ với các team engineering, R&D, business và design.",
+          "Đưa ra quyết định về sản phẩm dựa trên nhu cầu người dùng, dữ liệu và khả năng công nghệ.",
+          "Chuyển hóa các nghiên cứu AI và năng lực nền tảng (đặc biệt là LLMs, conversational frameworks và knowledge retrieval) thành các tính năng sản phẩm có khả năng scale.",
+          "Góp phần định hình trải nghiệm người dùng AI-native trong môi trường enterprise và nhiều lĩnh vực khác nhau."
+        ],
+        "department": "AI Delivery",
+        "experience": "Từ 2 năm",
+        "requirements": [
+          {
+            "title": "Yêu cầu",
+            "items": [
+              "2–3 năm kinh nghiệm trong product management, lý tưởng nhất là trong môi trường AI, SaaS, NLP hoặc EdTech.",
+              "Hiểu biết vững chắc về nền tảng AI và machine learning, đặc biệt là large-scale language models và nguyên lý generative AI.",
+              "Khả năng đã được chứng minh trong việc xác định yêu cầu sản phẩm, quản lý cross-functional teams và bàn giao các sản phẩm kỹ thuật phức tạp.",
+              "Kỹ năng giao tiếp tốt và thành thạo tiếng Anh, đặc biệt trong việc đọc tài liệu kỹ thuật và cộng tác với các team quốc tế.",
+              "Tư duy lấy người dùng làm trung tâm cùng kỹ năng giải quyết vấn đề tốt."
+            ]
+          },
+          {
+            "title": "Điểm cộng",
+            "items": [
+              "Có kinh nghiệm với conversational systems, chat/voice interfaces hoặc intelligent agent platforms.",
+              "Quen thuộc với vector databases, RAG pipelines, knowledge management hoặc các công nghệ giáo dục.",
+              "Đam mê với AI và mong muốn xây dựng các công cụ tạo tác động lớn cho người dùng.",
+              "Thành thạo làm việc trong các team agile cùng engineers và AI researchers."
+            ]
+          }
+        ]
+      },
+      "i18n": {
+        "source": "en",
+        "hash": "9b7a9318a6aec38d"
+      }
+    },
+    {
       "id": "project-manager",
       "hot": false,
       "postedAt": "27/10/2026",

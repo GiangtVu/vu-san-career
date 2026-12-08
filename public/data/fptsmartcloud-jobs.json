@@ -115,6 +115,7 @@
     "devops_engineer_infra",
     "business-analyst-ai-conversation",
     "fullstack-engineer",
+    "ai_product_manager",
     "ncp-business-development",
     "cbc-cloud-business-development",
     "abc-ai-business-development",
@@ -8276,6 +8277,132 @@
               "items": []
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "ai_product_manager",
+      "url": "https://fptsmartcloud.com/job_opportunity/ai_product_manager/",
+      "title": "AI Product Manager (AI Delivery Center)",
+      "image": "https://fptsmartcloud.com/wp-content/uploads/2025/05/ai-article-1-banner-shot-min.jpg",
+      "position": "Product Manager",
+      "department": "AI Delivery",
+      "location": "Hanoi",
+      "sections": [
+        {
+          "title": null,
+          "text": [
+            "FPT Smart Cloud is hiring an AI Product Manager to lead the design and delivery of next-generation GenAI platforms. This is a rare opportunity to build foundational AI products from the ground up, working alongside Vietnam’s top AI engineers and researchers."
+          ],
+          "groups": []
+        },
+        {
+          "title": "About FPT Smart Cloud",
+          "text": [
+            "FPT Smart Cloud (FCI) – a member of FPT Corporation, pioneers AI & Cloud solutions in Vietnam. FCI was founded with the mission to generating an immense leap in productivity and agility in business operations.",
+            "FPT Smart Cloud aims at leading the industry by focusing on building a firm technological foundation, developing diversified ecosystem products, and reaching global connectivity."
+          ],
+          "groups": [
+            {
+              "title": null,
+              "items": [
+                "Customized to specific needs: Providing cloud-based products and solutions customized to each industry.",
+                "All-in-one Platform: Consolidating FPT Smart Cloud technology and diverse business solutions all in one platform. AI & Cloud services are a Unify eco-system.",
+                "Local market leadership: Outstanding Cloud and AI technology infrastructure and platform to help local businesses grow their products and services online.",
+                "Deliver the future: Help customers achieve business outcomes faster by integrating world-class processes and technology."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Key Responsibilities (AI Product Manager)",
+          "text": [],
+          "groups": [
+            {
+              "title": null,
+              "items": [
+                "Own the full product lifecycle for GenAI solutions—from idea validation to development, launch, and iteration.",
+                "Define product strategy, create roadmaps, prioritize features, and work closely with engineering, R&D, business, and design teams.",
+                "Drive product decisions based on user needs, data, and technological capabilities.",
+                "Translate AI research and platform capabilities (especially LLMs, conversational frameworks, and knowledge retrieval) into scalable product features.",
+                "Help shape AI-native user experiences in both enterprise and various domains."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Requirements",
+          "text": [],
+          "groups": [
+            {
+              "title": null,
+              "items": [
+                "2–3 years of experience in product management, ideally in AI, SaaS, NLP, or EdTech environments.",
+                "Strong understanding of AI and machine learning fundamentals, especially large-scale language models and generative AI principles.",
+                "Proven ability to define product requirements, manage cross-functional teams, and deliver complex technical products.",
+                "Good communication skills and fluency in English, especially for reading technical material and collaborating with international teams.",
+                "User-centric mindset with strong problem-solving skills."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Preferred Qualifications",
+          "text": [],
+          "groups": [
+            {
+              "title": null,
+              "items": [
+                "Experience with conversational systems, chat/voice interfaces, or intelligent agent platforms.",
+                "Familiarity with vector databases, RAG pipelines, knowledge management, or educational technologies.",
+                "Passion for AI, and a drive to build impactful tools for users",
+                "Comfortable working in agile teams with engineers and AI researchers."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Top Benefits",
+          "text": [],
+          "groups": [
+            {
+              "title": null,
+              "items": [
+                "Salary: Competitive, pay according to ability. Negotiation during the interview.",
+                "Social insurance and health insurance according to labor laws.",
+                "Creative, open-minded working environment that respects individuals",
+                "FPT Premium Care package",
+                "Activities and culture with FCI and FPT Corporation",
+                "Study support package for children of FCI union",
+                "Sponsor related courses and certifications"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Working Environment:",
+          "text": [],
+          "groups": [
+            {
+              "title": null,
+              "items": [
+                "Working Location: Site Hanoi: 7th Floor, FPT Tower, no. 10 Pham Van Bach Street, Dich Vong ward, Cau Giay district, Hanoi.",
+                "Working hours: 8h30 AM – 12h00 PM 1h00 PM – 5h30 PM"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Contact Person:",
+          "text": [
+            "Pham Thi Ha My (Ms.) – Talent Acquisition Team Lead",
+            "Email: Mypth3@fpt.com",
+            "Phone: 0962456194",
+            "FPT Smart Cloud (FCI) Co., LTD",
+            "Address: 7th Floor, FPT Tower, No. 10 Pham Van Bach, Cau Giay Dist, Hanoi",
+            "Websites: FPT Cloud | FPT AI"
+          ],
+          "groups": []
         }
       ]
     },

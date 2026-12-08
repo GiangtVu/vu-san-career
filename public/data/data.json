@@ -4049,6 +4049,54 @@
       }
     },
     {
+      "id": "ai_product_manager",
+      "hot": false,
+      "postedAt": "08/12/2026",
+      "group": "biz",
+      "title": "AI Product Manager (AI Delivery Center)",
+      "level": "Senior",
+      "salary": "Thỏa thuận",
+      "deadline": "07/01/2027",
+      "location": "Hà Nội",
+      "desc": "Own the full product lifecycle for GenAI solutions—from idea validation to development, launch, and iteration.",
+      "stack": [],
+      "keywords": "ai product manager ai delivery",
+      "source": "https://fptsmartcloud.com/job_opportunity/ai_product_manager/",
+      "detail": {
+        "type": "Toàn thời gian",
+        "duties": [
+          "Own the full product lifecycle for GenAI solutions—from idea validation to development, launch, and iteration.",
+          "Define product strategy, create roadmaps, prioritize features, and work closely with engineering, R&D, business, and design teams.",
+          "Drive product decisions based on user needs, data, and technological capabilities.",
+          "Translate AI research and platform capabilities (especially LLMs, conversational frameworks, and knowledge retrieval) into scalable product features.",
+          "Help shape AI-native user experiences in both enterprise and various domains."
+        ],
+        "department": "AI Delivery",
+        "experience": "Từ 2 năm",
+        "requirements": [
+          {
+            "title": "Requirements",
+            "items": [
+              "2–3 years of experience in product management, ideally in AI, SaaS, NLP, or EdTech environments.",
+              "Strong understanding of AI and machine learning fundamentals, especially large-scale language models and generative AI principles.",
+              "Proven ability to define product requirements, manage cross-functional teams, and deliver complex technical products.",
+              "Good communication skills and fluency in English, especially for reading technical material and collaborating with international teams.",
+              "User-centric mindset with strong problem-solving skills."
+            ]
+          },
+          {
+            "title": "Preferred Qualifications",
+            "items": [
+              "Experience with conversational systems, chat/voice interfaces, or intelligent agent platforms.",
+              "Familiarity with vector databases, RAG pipelines, knowledge management, or educational technologies.",
+              "Passion for AI, and a drive to build impactful tools for users",
+              "Comfortable working in agile teams with engineers and AI researchers."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "project-manager",
       "hot": false,
       "postedAt": "27/10/2026",
