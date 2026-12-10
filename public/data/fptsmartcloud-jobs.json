@@ -1,6 +1,7 @@
 {
   "source": "https://fptsmartcloud.com/co-hoi-nghe-nghiep/",
   "listed": [
+    "field-application-engineer-ai-vision",
     "senior-sales-ai-solutions",
     "senior-data-center-infrastructure-me-engineer",
     "site-reliability-engineer-sre-devsecops-automation",
@@ -133,6 +134,156 @@
     "cloud_openstack_engineer"
   ],
   "jobs": [
+    {
+      "id": "field-application-engineer-ai-vision",
+      "url": "https://fptsmartcloud.com/job_opportunity/field-application-engineer-ai-vision/",
+      "title": "Field Application Engineer – AI Vision",
+      "image": "https://fptsmartcloud.com/wp-content/uploads/2026/01/15.01.26-HHN-2835.jpg",
+      "sections": [
+        {
+          "title": null,
+          "text": [
+            "FPT Smart Cloud (FCI) – a member of FPT Corporation, pioneers AI & Cloud solutions in Vietnam. FCI was founded with the mission to generating an immense leap in productivity and agility in business operations.",
+            "FPT Smart Cloud aims at leading the industry by focusing on building a firm technological foundation, developing diversified ecosystem products, and reaching global connectivity."
+          ],
+          "groups": [
+            {
+              "title": null,
+              "items": [
+                "Customized to specific needs: Providing cloud-based products and solutions customized to each industry.",
+                "All-in-one Platform: Consolidating FPT Smart Cloud technology and diverse business solutions all in one platform. AI & Cloud services are a Unify eco-system.",
+                "Local market leadership: Outstanding Cloud and AI technology infrastructure and platform to help local businesses grow their products and services online.",
+                "Deliver the future: Help customers achieve business outcomes faster by integrating world-class processes and technology."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Overview",
+          "text": [],
+          "groups": [
+            {
+              "title": null,
+              "items": [
+                "Responsible for solution consulting, demonstrations, on-site assessments, setup, and testing of Camera AI (Vision Agents) solutions, from the initial customer inquiry through to stable operation in the field.",
+                "Serve as the technical point of contact alongside Sales and partners during the presales stage, and collaborate with AI Engineers, Backend/Platform teams, Business Analysts (BAs), and the customer’s IT/Operations teams during implementation."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Job Responsibilities",
+          "text": [
+            "Discovery & Feasibility Assessment",
+            "Demonstrations",
+            "Solution Proposal & PoC",
+            "Sales & Partner Support",
+            "Product Feedback"
+          ],
+          "groups": [
+            {
+              "title": null,
+              "items": [
+                "Work with customers to understand their operational processes, Standard Operating Procedures (SOPs), and monitoring requirements. Translate their needs into specific use cases and templates.",
+                "Assess feasibility before the Proof of Concept (PoC) stage."
+              ]
+            },
+            {
+              "title": null,
+              "items": [
+                "Prepare and deliver industry-specific demonstrations for operational staff, technical teams, and management.",
+                "Run demonstrations using the customer’s own sample videos: create agents from templates, review events, explain AI-generated insights, and present reports.",
+                "Build and maintain a demo toolkit, including an industry-specific video clip library, demo scripts, and answers to challenging questions."
+              ]
+            },
+            {
+              "title": null,
+              "items": [
+                "Recommend suitable use case packages and estimate infrastructure requirements as input for quotations in collaboration with Sales.",
+                "Agree on success criteria with the customer before the trial. Conduct PoCs using a small number of cameras and report on accuracy and the reasons for errors.",
+                "Provide a comprehensive handover to the implementation team once the customer signs the contract, including requirements, acceptance criteria, and on-site information.",
+                "Support the definition of agent criteria/specifications and prompt tuning for each use case."
+              ]
+            },
+            {
+              "title": null,
+              "items": [
+                "Train Sales teams and partners to independently deliver standard demo scenarios.",
+                "Answer technical questions and support the preparation of solution sections in proposals and tender documents."
+              ]
+            },
+            {
+              "title": null,
+              "items": [
+                "Collect new requirements and identify product feature gaps, then regularly communicate them to the Product team."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Requirements",
+          "text": [],
+          "groups": [
+            {
+              "title": null,
+              "items": [
+                "2–3 years of experience in presales, solution engineering, or implementation roles in the camera, AI, IoT, or security systems domains.",
+                "Strong presentation and demonstration skills, with the ability to communicate effectively with both technical teams and management.",
+                "Ability to ask the right questions and uncover customers’ core business problems, rather than simply taking orders.",
+                "Able to read and understand technical documentation in English. English communication skills are an advantage.",
+                "Preferred: Basic knowledge of Python/scripting and ffmpeg/RTSP for setting up demo streams.",
+                "Knowledge of CCTV/IP cameras, RTSP/ONVIF, NVR/VMS, and Computer Vision/VLM.",
+                "Willingness to work on-site and travel for business."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Top Benefits",
+          "text": [],
+          "groups": [
+            {
+              "title": null,
+              "items": [
+                "Salary: Competitive, pay according to ability. Negotiation during the interview.",
+                "Social insurance and health insurance according to labor laws.",
+                "Creative, open-minded working environment that respects individuals",
+                "FPT Premium Care package",
+                "Activities and culture with FCI and FPT Corporation",
+                "Study support package for children of FCI union",
+                "Sponsor related courses and certifications"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Working Environment:",
+          "text": [],
+          "groups": [
+            {
+              "title": null,
+              "items": [
+                "Working Location: Site HN: 22th Floor, Vinacomin, no. 3 Duong Dinh Nghe, Yen Hoa, Hanoi",
+                "Working hours: 8h30 AM – 12h00 PM 1h00 PM – 5h30 PM",
+                "Working days: Monday to Friday (weekends off)"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Contact Person:",
+          "text": [
+            "Pham Thi Ha My (Ms.) – Talent Acquisition Team Lead",
+            "Email: Mypth3@fpt.com",
+            "Phone: 0962456194",
+            "FPT Smart Cloud (FCI) Co., LTD",
+            "Address: 7th Floor, FPT Tower, No. 10 Pham Van Bach, Cau Giay Dist, Hanoi",
+            "Websites: FPT Cloud | FPT AI"
+          ],
+          "groups": []
+        }
+      ]
+    },
     {
       "id": "site-reliability-engineer-sre-devsecops-automation",
       "url": "https://fptsmartcloud.com/job_opportunity/site-reliability-engineer-sre-devsecops-automation/",

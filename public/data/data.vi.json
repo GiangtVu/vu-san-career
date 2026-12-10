@@ -30,6 +30,64 @@
   },
   "jobs": [
     {
+      "id": "field-application-engineer-ai-vision",
+      "hot": true,
+      "postedAt": "10/12/2026",
+      "group": "eng",
+      "title": "Field Application Engineer – AI Vision",
+      "level": "Middle",
+      "salary": "Thỏa thuận",
+      "deadline": "09/01/2027",
+      "location": "Hà Nội",
+      "desc": "Chịu trách nhiệm tư vấn giải pháp, demo, đánh giá tại hiện trường, setup và testing cho các giải pháp Camera AI (Vision Agents), từ giai đoạn khách hàng tìm…",
+      "stack": [
+        "Python"
+      ],
+      "keywords": "field application engineer – ai vision  python",
+      "source": "https://fptsmartcloud.com/job_opportunity/field-application-engineer-ai-vision/",
+      "detail": {
+        "type": "Toàn thời gian",
+        "duties": [
+          "Chịu trách nhiệm tư vấn giải pháp, demo, đánh giá tại hiện trường, setup và testing cho các giải pháp Camera AI (Vision Agents), từ giai đoạn khách hàng tìm hiểu ban đầu đến khi vận hành ổn định.",
+          "Đóng vai trò là đầu mối kỹ thuật phối hợp với Sales và đối tác trong giai đoạn presales; cộng tác với AI Engineers, Backend/Platform teams, Business Analysts (BAs) và đội IT/Operations của khách hàng trong quá trình triển khai.",
+          "Làm việc với khách hàng để hiểu quy trình vận hành, Standard Operating Procedures (SOPs) và yêu cầu monitoring. Chuyển đổi nhu cầu thành các use case và template cụ thể.",
+          "Đánh giá tính khả thi trước giai đoạn Proof of Concept (PoC).",
+          "Chuẩn bị và thực hiện các buổi demo theo từng ngành nghề cho nhân viên vận hành, đội kỹ thuật và cấp quản lý.",
+          "Thực hiện demo bằng video mẫu của chính khách hàng: tạo agents từ templates, review events, giải thích insights do AI tạo ra và trình bày báo cáo.",
+          "Xây dựng và duy trì bộ công cụ demo, bao gồm thư viện video clip theo ngành, kịch bản demo và câu trả lời cho các câu hỏi khó.",
+          "Đề xuất gói use case phù hợp và ước lượng yêu cầu hạ tầng làm cơ sở cho báo giá, phối hợp cùng Sales.",
+          "Thống nhất tiêu chí thành công với khách hàng trước khi chạy thử nghiệm. Thực hiện PoC với số lượng camera nhỏ và báo cáo về độ chính xác cũng như nguyên nhân lỗi.",
+          "Bàn giao đầy đủ cho team implementation sau khi khách hàng ký hợp đồng, bao gồm requirements, acceptance criteria và thông tin tại hiện trường.",
+          "Hỗ trợ định nghĩa tiêu chí/specification cho agent và tuning prompt cho từng use case.",
+          "Đào tạo đội ngũ Sales và đối tác để tự chủ thực hiện các kịch bản demo chuẩn.",
+          "Giải đáp thắc mắc kỹ thuật và hỗ trợ soạn thảo phần giải pháp trong các proposal và hồ sơ thầu.",
+          "Thu thập các yêu cầu mới và xác định khoảng trống tính năng sản phẩm, sau đó thường xuyên trao đổi với Product team."
+        ],
+        "experience": "Từ 2 năm",
+        "requirements": [
+          {
+            "title": "Yêu cầu",
+            "items": [
+              "2–3 năm kinh nghiệm ở vị trí presales, solution engineering hoặc implementation trong lĩnh vực camera, AI, IoT hoặc hệ thống an ninh.",
+              "Kỹ năng thuyết trình và demo tốt, có khả năng giao tiếp hiệu quả với cả đội kỹ thuật và cấp quản lý.",
+              "Khả năng đặt đúng câu hỏi và khám phá vấn đề cốt lõi trong kinh doanh của khách hàng, thay vì chỉ nhận lệnh.",
+              "Có khả năng đọc hiểu tài liệu kỹ thuật tiếng Anh. Kỹ năng giao tiếp tiếng Anh là một lợi thế.",
+              "Ưu tiên: Có kiến thức cơ bản về Python/scripting và ffmpeg/RTSP để thiết lập stream demo.",
+              "Hiểu biết về CCTV/IP cameras, RTSP/ONVIF, NVR/VMS và Computer Vision/VLM.",
+              "Sẵn sàng làm việc onsite và đi công tác."
+            ]
+          }
+        ],
+        "skills": [
+          "Python"
+        ]
+      },
+      "i18n": {
+        "source": "en",
+        "hash": "d9640246ea46410b"
+      }
+    },
+    {
       "id": "site-reliability-engineer-sre-devsecops-automation",
       "hot": true,
       "postedAt": "04/12/2026",
@@ -168,7 +226,7 @@
     },
     {
       "id": "product-manager-ai-product-portfolio",
-      "hot": true,
+      "hot": false,
       "postedAt": "26/11/2026",
       "group": "biz",
       "title": "Product Manager (AI Product Portfolio)",

@@ -30,6 +30,60 @@
   },
   "jobs": [
     {
+      "id": "field-application-engineer-ai-vision",
+      "hot": true,
+      "postedAt": "10/12/2026",
+      "group": "eng",
+      "title": "Field Application Engineer – AI Vision",
+      "level": "Middle",
+      "salary": "Thỏa thuận",
+      "deadline": "09/01/2027",
+      "location": "Hà Nội",
+      "desc": "Responsible for solution consulting, demonstrations, on-site assessments, setup, and testing of Camera AI (Vision Agents) solutions, from the initial…",
+      "stack": [
+        "Python"
+      ],
+      "keywords": "field application engineer – ai vision  python",
+      "source": "https://fptsmartcloud.com/job_opportunity/field-application-engineer-ai-vision/",
+      "detail": {
+        "type": "Toàn thời gian",
+        "duties": [
+          "Responsible for solution consulting, demonstrations, on-site assessments, setup, and testing of Camera AI (Vision Agents) solutions, from the initial customer inquiry through to stable operation in the field.",
+          "Serve as the technical point of contact alongside Sales and partners during the presales stage, and collaborate with AI Engineers, Backend/Platform teams, Business Analysts (BAs), and the customer’s IT/Operations teams during implementation.",
+          "Work with customers to understand their operational processes, Standard Operating Procedures (SOPs), and monitoring requirements. Translate their needs into specific use cases and templates.",
+          "Assess feasibility before the Proof of Concept (PoC) stage.",
+          "Prepare and deliver industry-specific demonstrations for operational staff, technical teams, and management.",
+          "Run demonstrations using the customer’s own sample videos: create agents from templates, review events, explain AI-generated insights, and present reports.",
+          "Build and maintain a demo toolkit, including an industry-specific video clip library, demo scripts, and answers to challenging questions.",
+          "Recommend suitable use case packages and estimate infrastructure requirements as input for quotations in collaboration with Sales.",
+          "Agree on success criteria with the customer before the trial. Conduct PoCs using a small number of cameras and report on accuracy and the reasons for errors.",
+          "Provide a comprehensive handover to the implementation team once the customer signs the contract, including requirements, acceptance criteria, and on-site information.",
+          "Support the definition of agent criteria/specifications and prompt tuning for each use case.",
+          "Train Sales teams and partners to independently deliver standard demo scenarios.",
+          "Answer technical questions and support the preparation of solution sections in proposals and tender documents.",
+          "Collect new requirements and identify product feature gaps, then regularly communicate them to the Product team."
+        ],
+        "experience": "Từ 2 năm",
+        "requirements": [
+          {
+            "title": "Requirements",
+            "items": [
+              "2–3 years of experience in presales, solution engineering, or implementation roles in the camera, AI, IoT, or security systems domains.",
+              "Strong presentation and demonstration skills, with the ability to communicate effectively with both technical teams and management.",
+              "Ability to ask the right questions and uncover customers’ core business problems, rather than simply taking orders.",
+              "Able to read and understand technical documentation in English. English communication skills are an advantage.",
+              "Preferred: Basic knowledge of Python/scripting and ffmpeg/RTSP for setting up demo streams.",
+              "Knowledge of CCTV/IP cameras, RTSP/ONVIF, NVR/VMS, and Computer Vision/VLM.",
+              "Willingness to work on-site and travel for business."
+            ]
+          }
+        ],
+        "skills": [
+          "Python"
+        ]
+      }
+    },
+    {
       "id": "site-reliability-engineer-sre-devsecops-automation",
       "hot": true,
       "postedAt": "04/12/2026",
@@ -160,7 +214,7 @@
     },
     {
       "id": "product-manager-ai-product-portfolio",
-      "hot": true,
+      "hot": false,
       "postedAt": "26/11/2026",
       "group": "biz",
       "title": "Product Manager (AI Product Portfolio)",
