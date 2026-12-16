@@ -30,6 +30,76 @@
   },
   "jobs": [
     {
+      "id": "senior-devops-engineer-ai-product",
+      "hot": true,
+      "postedAt": "16/12/2026",
+      "group": "ops",
+      "title": "Senior DevOps Engineer (AI Product)",
+      "level": "Senior",
+      "salary": "Thỏa thuận",
+      "deadline": "15/01/2027",
+      "location": "Hà Nội",
+      "desc": "Thiết kế kiến trúc triển khai (SaaS, private cloud và hybrid) trên FPT Cloud, AWS và Azure, đảm bảo tuân thủ các yêu cầu về lưu trữ dữ liệu tại Nhật Bản.",
+      "stack": [
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "AWS",
+        "Azure"
+      ],
+      "keywords": "senior devops engineer  kubernetes docker terraform aws azure ci/cd",
+      "source": "https://fptsmartcloud.com/job_opportunity/senior-devops-engineer-ai-product/",
+      "detail": {
+        "type": "Toàn thời gian",
+        "duties": [
+          "Thiết kế kiến trúc triển khai (SaaS, private cloud và hybrid) trên FPT Cloud, AWS và Azure, đảm bảo tuân thủ các yêu cầu về lưu trữ dữ liệu tại Nhật Bản.",
+          "Xây dựng và duy trì Infrastructure as Code (IaC) cùng các CI/CD pipeline cho môi trường development, staging và production.",
+          "Triển khai và vận hành các thành phần hạ tầng AI, bao gồm serving model dựa trên GPU (LLM, ASR, TTS), vector databases, RAG pipelines và LLM gateways.",
+          "Thiết lập hệ thống monitoring, định nghĩa và duy trì SLOs/SLAs, xử lý sự cố production và thực hiện postmortem reviews. Tham gia on-call rotations theo giờ làm việc của Nhật Bản (Nhật Bản nhanh hơn Việt Nam 2 tiếng).",
+          "Đảm bảo an toàn đám mây (cloud security) liên quan đến IAM, networking, secrets management, backup và disaster recovery (DR). Chuẩn bị tài liệu kỹ thuật phục vụ đánh giá bảo mật từ phía khách hàng.",
+          "Phối hợp với đội ngũ Tokyo trong việc tính toán sizing hạ tầng, kiến trúc tích hợp và xây dựng operational runbooks.",
+          "Theo dõi và tối ưu hóa chi phí hạ tầng đám mây và GPU.",
+          "Tốt nghiệp Cử nhân chuyên ngành Công nghệ thông tin, Khoa học máy tính, Kỹ thuật phần mềm hoặc lĩnh vực kỹ thuật liên quan.",
+          "Ít nhất 3 năm kinh nghiệm ở vị trí tương đương như DevOps, Cloud Engineer hoặc Infrastructure Engineer.",
+          "Có kinh nghiệm thực chiến vận hành hệ thống production trên AWS hoặc Azure, từng thiết kế và xây dựng ít nhất một hệ thống từ đầu.",
+          "Thành thạo Kubernetes, Docker, Terraform (hoặc các công cụ IaC tương đương) và CI/CD.",
+          "Có kinh nghiệm triển khai ít nhất một hệ thống AI vào production, đặc biệt là serving model dựa trên GPU hoặc giải pháp RAG.",
+          "Có kinh nghiệm xử lý sự cố production và sử dụng thành thạo các công cụ monitoring và logging.",
+          "Hiểu biết vững chắc về cloud networking và security.",
+          "Khả năng đọc hiểu và viết tài liệu kỹ thuật bằng tiếng Anh.",
+          "Sẵn sàng tham gia on-call rotations theo giờ làm việc của Nhật Bản.",
+          "Trình độ tiếng Nhật từ JLPT N3 trở lên.",
+          "Có kinh nghiệm làm việc với khách hàng Nhật Bản hoặc trong ngành Ngân hàng, Dịch vụ Tài chính và Bảo hiểm (BFSI).",
+          "Am hiểu các tiêu chuẩn và quy định FISC, ISMS (ISO 27001) và APPI.",
+          "Có kinh nghiệm với các hệ thống voice real-time như SIP và WebRTC.",
+          "Có kinh nghiệm làm việc với FPT Cloud.",
+          "Các chứng chỉ liên quan như AWS, Azure hoặc Certified Kubernetes Administrator (CKA).",
+          "Lương: Cạnh tranh, trả theo năng lực. Có thể thương lượng khi phỏng vấn.",
+          "Bảo hiểm xã hội và bảo hiểm y tế theo luật lao động.",
+          "Gói chăm sóc sức khỏe FPT Premium Care.",
+          "Tham gia các hoạt động văn hóa doanh nghiệp cùng FCI và Tập đoàn FPT.",
+          "Hỗ trợ chi phí cho các khóa học chuyên môn và chứng chỉ nghề nghiệp.",
+          "Môi trường làm việc sáng tạo, cởi mở và tôn trọng cá nhân.",
+          "Nơi làm việc năng động, lấy công nghệ làm trung tâm và đề cao sự cộng tác, được tiếp xúc với các ứng dụng AI tiên tiến.",
+          "Làm việc cùng các kỹ sư AI hàng đầu và những người đổi mới sản phẩm trong hệ sinh thái đang phát triển nhanh chóng.",
+          "Cơ hội dẫn dắt một dòng sản phẩm AI chiến lược và định hình sự tăng trưởng của nó tại thị trường Việt Nam và quốc tế."
+        ],
+        "experience": "Từ 3 năm",
+        "skills": [
+          "Kubernetes",
+          "Docker",
+          "Terraform",
+          "AWS",
+          "Azure",
+          "CI/CD"
+        ]
+      },
+      "i18n": {
+        "source": "en",
+        "hash": "d52dc43269c3c5c5"
+      }
+    },
+    {
       "id": "field-application-engineer-ai-vision",
       "hot": true,
       "postedAt": "10/12/2026",
@@ -148,7 +218,7 @@
     },
     {
       "id": "forward-deployed-engineer-fde",
-      "hot": true,
+      "hot": false,
       "postedAt": "26/11/2026",
       "group": "eng",
       "title": "Forward Deployed Engineer (FDE)",

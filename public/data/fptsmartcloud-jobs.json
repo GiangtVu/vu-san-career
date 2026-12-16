@@ -1,6 +1,7 @@
 {
   "source": "https://fptsmartcloud.com/co-hoi-nghe-nghiep/",
   "listed": [
+    "senior-devops-engineer-ai-product",
     "field-application-engineer-ai-vision",
     "senior-sales-ai-solutions",
     "senior-data-center-infrastructure-me-engineer",
@@ -134,6 +135,111 @@
     "cloud_openstack_engineer"
   ],
   "jobs": [
+    {
+      "id": "senior-devops-engineer-ai-product",
+      "url": "https://fptsmartcloud.com/job_opportunity/senior-devops-engineer-ai-product/",
+      "title": "Senior DevOps Engineer (AI Product)",
+      "image": "https://fptsmartcloud.com/wp-content/uploads/2026/04/bg-reg-mb-v3.png",
+      "sections": [
+        {
+          "title": null,
+          "text": [
+            "FPT Smart Cloud (FCI) – a member of FPT Corporation, pioneers AI & Cloud solutions in Vietnam. FCI was founded with the mission to generating an immense leap in productivity and agility in business operations.",
+            "FPT Smart Cloud aims at leading the industry by focusing on building a firm technological foundation, developing diversified ecosystem products, and reaching global connectivity."
+          ],
+          "groups": [
+            {
+              "title": null,
+              "items": [
+                "Customized to specific needs: Providing cloud-based products and solutions customized to each industry.",
+                "All-in-one Platform: Consolidating FPT Smart Cloud technology and diverse business solutions all in one platform. AI & Cloud services are a Unify eco-system.",
+                "Local market leadership: Outstanding Cloud and AI technology infrastructure and platform to help local businesses grow their products and services online.",
+                "Deliver the future: Help customers achieve business outcomes faster by integrating world-class processes and technology."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Overview",
+          "text": [
+            "FPT.AI (FPT Smart Cloud) is expanding its AI Agent products into the Japanese market, including AI VoiceAgent, AI ChatAgent, AI Enhance, and AI Mentor.",
+            "Based in Hanoi, the Offshore Engineering Team is responsible for building, testing, deploying, and operating AI solutions for Japanese enterprise customers, working closely with FPT.AI’s Tokyo team to ensure successful delivery and operations.",
+            "Nice to have",
+            "Working location: Site Hanoi – 22nd Floor, Vinacomin Tower, No. 3 Duong Dinh Nghe, Cau Giay, Hanoi",
+            "Working hours: 8:30 AM – 12:00 PM, 1:00 PM – 5:30 PM",
+            "FPT Smart Cloud Talent Acquisition Team",
+            "Email: FCI.TA@fpt.com",
+            "Giang Thi Vu (Ms.) – Talent Acquisition Business Partner",
+            "Email: VuGT2@fpt.com",
+            "Phone: 0973084280",
+            "FPT Smart Cloud (FCI) Co., Ltd",
+            "Address: 7th Floor, FPT Tower, No. 10 Pham Van Bach, Cau Giay Ward, Hanoi, Vietnam",
+            "Websites: FPT Cloud | FPT AI"
+          ],
+          "groups": [
+            {
+              "title": "Key Responsibilities",
+              "items": [
+                "Design deployment architectures (SaaS, private cloud, and hybrid) on FPT Cloud, AWS, and Azure, ensuring compliance with Japanese data residency requirements.",
+                "Build and maintain Infrastructure as Code (IaC) and CI/CD pipelines across development, staging, and production environments.",
+                "Deploy and operate AI infrastructure components, including GPU-based model serving (LLM, ASR, TTS), vector databases, RAG pipelines, and LLM gateways.",
+                "Establish monitoring systems, define and maintain SLOs/SLAs, handle production incidents, and conduct postmortem reviews. Participate in on-call rotations aligned with Japanese business hours (Japan is 2 hours ahead of Vietnam).",
+                "Ensure cloud security across IAM, networking, secrets management, backup, and disaster recovery (DR). Prepare technical documentation for customer security reviews.",
+                "Collaborate with the Tokyo team on infrastructure sizing, integration architecture, and operational runbooks.",
+                "Monitor and optimize cloud infrastructure and GPU costs."
+              ]
+            },
+            {
+              "title": "Requirements",
+              "items": [
+                "Bachelor’s degree in Information Technology, Computer Science, Software Engineering, or a related technical field.",
+                "At least 3 years of experience in a similar DevOps, Cloud Engineer, or Infrastructure Engineer role.",
+                "Hands-on experience operating production systems on AWS or Azure, with experience designing and building at least one system from scratch.",
+                "Strong proficiency in Kubernetes, Docker, Terraform (or equivalent IaC tools), and CI/CD.",
+                "Experience deploying at least one AI system into production, particularly GPU-based model serving or RAG solutions.",
+                "Proven experience handling production incidents and hands-on experience with monitoring and logging tools.",
+                "Solid understanding of cloud networking and security.",
+                "Ability to read and write technical documentation in English.",
+                "Willingness to participate in on-call rotations aligned with Japanese business hours."
+              ]
+            },
+            {
+              "title": null,
+              "items": [
+                "Japanese language proficiency at JLPT N3 level or above.",
+                "Experience working with Japanese clients or in the Banking, Financial Services, and Insurance (BFSI) industry.",
+                "Familiarity with FISC, ISMS (ISO 27001), and APPI standards and regulations.",
+                "Experience with real-time voice systems, such as SIP and WebRTC.",
+                "Experience with FPT Cloud.",
+                "Relevant certifications such as AWS, Azure, or Certified Kubernetes Administrator (CKA)."
+              ]
+            },
+            {
+              "title": "Top Benefits",
+              "items": [
+                "Salary: Competitive, paid according to ability. Negotiable during the interview.",
+                "Social insurance and health insurance according to labor laws.",
+                "FPT Premium Care package.",
+                "Corporate cultural activities with FCI and FPT Corporation.",
+                "Sponsorship for professional courses and certifications.",
+                "Creative, open-minded working environment that respects individuals.",
+                "Dynamic, tech-driven and collaborative workplace with exposure to advanced AI applications.",
+                "Work alongside top AI engineers and product innovators in a fast-growing ecosystem.",
+                "Opportunity to lead a strategic AI product line and shape its growth in Vietnam and international markets."
+              ]
+            },
+            {
+              "title": "Working Environment",
+              "items": []
+            },
+            {
+              "title": "Contact Person",
+              "items": []
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "field-application-engineer-ai-vision",
       "url": "https://fptsmartcloud.com/job_opportunity/field-application-engineer-ai-vision/",
