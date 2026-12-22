@@ -30,6 +30,54 @@
   },
   "jobs": [
     {
+      "id": "business-analyst-product-owner-cloud-cmdb",
+      "hot": true,
+      "postedAt": "22/12/2026",
+      "group": "biz",
+      "title": "BUSINESS ANALYST / PRODUCT OWNER (CLOUD & CMDB)",
+      "level": "Middle",
+      "salary": "Thỏa thuận",
+      "deadline": "21/01/2027",
+      "location": "Hà Nội",
+      "desc": "Translate Cloud Operations requirements into clear, measurable, and acceptance-ready product requirements, driving effective CMDB adoption across the…",
+      "stack": [
+        "OpenStack",
+        "SQL"
+      ],
+      "keywords": "business analyst / product owner  openstack sql",
+      "source": "https://fptsmartcloud.com/job_opportunity/business-analyst-product-owner-cloud-cmdb/",
+      "detail": {
+        "type": "Toàn thời gian",
+        "duties": [
+          "Translate Cloud Operations requirements into clear, measurable, and acceptance-ready product requirements, driving effective CMDB adoption across the organization.",
+          "Conduct requirement discovery with NOC, Cloud Operations, OSS, Observability, and Security teams to identify use cases, stakeholders, process owners, SOPs, and integration needs.",
+          "Collaborate with Architects and development teams to define CI Models, Relationship Models, business rules, data contracts, and integration scope across SEC, S3, Storage, VMware, and OpenStack.",
+          "Define functional specifications for CI/Service/Tenant Impact Analysis, Change Analysis, and RCA Support; establish business scenarios and acceptance criteria.",
+          "Own and manage the product roadmap, backlog, user stories, and Commit/Uncommit prioritization. Work closely with the Security Team to define security baselines, compliance requirements, exceptions, and Security Impact Analysis.",
+          "Coordinate pilot implementations, UAT, user training, product acceptance, and adoption tracking. Collect baseline metrics, user feedback, and report on product value and effectiveness."
+        ],
+        "experience": "Từ 3 năm",
+        "requirements": [
+          {
+            "title": "Job Requirements",
+            "items": [
+              "Bachelor’s degree in Information Technology, Computer Science, or a related field.",
+              "At least 3 years of experience as a Business Analyst (BA) or Product Owner (PO) in enterprise software projects.",
+              "Hands-on experience with Agile/Scrum methodologies, backlog management, stakeholder coordination, and business documentation.",
+              "Strong skills in requirement elicitation, business analysis, process modeling, user story writing, and acceptance criteria definition.",
+              "Good understanding of SQL, REST APIs, data modeling, and fundamental Cloud infrastructure concepts.",
+              "Experience with CMDB/ITIL, Cloud Operations, or Security Configuration Management.",
+              "Familiarity with BPMN/UML, dependency relationship modeling, and product usage analytics."
+            ]
+          }
+        ],
+        "skills": [
+          "OpenStack",
+          "SQL"
+        ]
+      }
+    },
+    {
       "id": "senior-devops-engineer-ai-product",
       "hot": true,
       "postedAt": "16/12/2026",
@@ -151,7 +199,7 @@
     },
     {
       "id": "site-reliability-engineer-sre-devsecops-automation",
-      "hot": true,
+      "hot": false,
       "postedAt": "04/12/2026",
       "group": "ops",
       "title": "Site Reliability Engineer (SRE) – DevSecOps & Automation",
